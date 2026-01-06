@@ -1,0 +1,20 @@
+# Node / tooling
+node_modules/
+dist/
+public/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Secrets
+secrets/
+*.pem
+*.key
